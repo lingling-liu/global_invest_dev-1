@@ -51,9 +51,9 @@ def threshold_select_raster(base_raster_path, select_raster_path, threshold_val,
         [(base_raster_path, 1), (select_raster_path, 1)],
         threshold_select_op, target_path, gdal.GDT_Float32, -9999)
 
-
+             
 def calculate_for_landcover(task_graph, landcover_path):
-    landcover_key = os.path.splitext(os.path.basename(landcover_path))[0]
+    landcover_key = os.path.splitext(os.path.basename(landcover_path))[0] 
     output_dir = os.path.join(WORKING_DIR, landcover_key)
     for dir_path in [output_dir, ECOSHARD_DIR, CHURN_DIR]:
         try:
